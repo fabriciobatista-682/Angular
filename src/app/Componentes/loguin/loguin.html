@@ -1,0 +1,20 @@
+<div class="background-container">
+  <h1 class="page-title">Login</h1>
+
+  <p-card class="card-container">
+    <form [formGroup]="formLogin" (ngSubmit)="entrar()" class="form-wrapper">
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input id="email" type="text" pInputText formControlName="email" placeholder="Email" />
+      </div>
+
+      <div class="input-group">
+        <label for="senha">Senha</label>
+        <p-password id="senha" formControlName="senha" [feedback]="false" placeholder="Senha"></p-password>
+      </div>
+
+      <button pButton type="submit" label="Entrar" icon="pi pi-sign-in" class="login-button"></button>
+    </form>
+  </p-card>
+</div>

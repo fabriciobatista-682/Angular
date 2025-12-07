@@ -1,0 +1,19 @@
+<div>
+  <form [formGroup]="formloguin" (ngSubmit)="entrar()">
+
+    <label>Email</label>
+    <input type="email" formControlName="email">
+    <span *ngIf="formloguin.get('email')?.invalid && formloguin.get('email')?.touched">
+      Email inválido
+    </span>
+
+    <label>Senha</label>
+    <input type="password" formControlName="senha">
+    <span *ngIf="formloguin.get('senha')?.invalid && formloguin.get('senha')?.touched">
+      Senha inválida
+    </span>
+
+    <button type="submit">Entrar</button>
+
+  </form>
+</div>

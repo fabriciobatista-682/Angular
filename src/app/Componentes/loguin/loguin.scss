@@ -1,0 +1,65 @@
+.background-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  position: relative;
+}
+
+.page-title {
+  position: absolute;
+  top: 40px;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #643c3c;
+}
+
+.card-container {
+  width: 360px;
+  padding: 2rem;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 2px solid #dcdcdc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  color: #000;
+}
+
+.input-group input {
+  background: #ffffff !important;
+  color: #000 !important;
+  border: 1px solid #ccc;
+}
+
+:host ::ng-deep .p-password input {
+  background: #ffffff !important;
+  color: #000 !important;
+  border: 1px solid #ccc !important;
+}
+
+.login-button {
+  width: 100%;
+  margin-top: 1rem;
+  background: #90ee90 !important;
+  color: #000 !important;
+  border: none !important;
+}
+
+.login-button:hover {
+  background: #76c776 !important;
+}
