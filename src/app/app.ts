@@ -7,9 +7,11 @@ import { RouterLink, RouterLinkWithHref } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { FormGroup } from '@angular/forms';
 import { AutoCompleteModule } from 'primeng/autocomplete';
+import { Lista } from './Componentes/lista/lista';
+import { Loguin } from './Componentes/loguin/loguin';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Aula3],
+  imports: [RouterOutlet,],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

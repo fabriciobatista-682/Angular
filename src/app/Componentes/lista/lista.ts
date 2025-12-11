@@ -1,20 +1,14 @@
-import { ButtonModule } from 'primeng/button';
-import { ListaService } from './../../service/lista-service';
 import { Component, inject, OnInit } from '@angular/core';
-import { FormsModule, NgForm, NgModel, Form } from '@angular/forms';
-import { CommonModule } from '@angular/common';
-import { MatButtonModule } from '@angular/material/button';
-import { Tarefa } from '../../service/lista-service';
+import { FormsModule } from '@angular/forms';
+import { CommonModule, NgFor } from '@angular/common';
+import { ButtonModule } from 'primeng/button';
+import { InputTextModule } from 'primeng/inputtext';
+import { ListaService, Tarefa } from '../../service/lista-service';
 import { MatTableModule } from '@angular/material/table';
-import { MatFormFieldModule } from '@angular/material/form-field';
-import { MatInputModule } from '@angular/material/input';
-import { TableModule } from 'primeng/table';
-
 
 @Component({
   selector: 'app-lista',
-  imports: [FormsModule, CommonModule, MatButtonModule, MatTableModule,
-    MatInputModule, MatFormFieldModule, ButtonModule, TableModule],
+  imports: [FormsModule, CommonModule, MatTableModule, ButtonModule, InputTextModule],
   templateUrl: './lista.html',
   styleUrl: './lista.scss',
 })
@@ -22,10 +16,10 @@ export class Lista implements OnInit {
   private service = inject(ListaService);
   novoTitulo = '';
   tarefas: Tarefa[] = [];
-  colunas = ['titulos', 'status', 'acoes'];
+  colunas = ['titulo', 'status', 'acoes'];
 
   ngOnInit(): void {
-    this.carregarTarefas()
+    this.carregarTarefas();
   }
   carregarTarefas() {
     this.service.listar().subscribe({
@@ -33,13 +27,11 @@ export class Lista implements OnInit {
       error: (erro) => console.error('Erro:', erro)
     });
   }
-
   salvar() {
     if (!this.novoTitulo) return;
     this.service.adicionar(this.novoTitulo).subscribe(() => {
       this.carregarTarefas();
       this.novoTitulo = '';
-
     });
   }
   deletar(id: string) {

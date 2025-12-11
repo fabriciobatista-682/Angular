@@ -5,7 +5,6 @@ import { MatListModule } from '@angular/material/list';
 import { MatButtonModule } from '@angular/material/button';
 import { MatFormField, MatLabel } from '@angular/material/input';
 import { ListaDeFrutas } from '../service/lista-de-frutas/lista-de-frutas';
-import { Loguin } from '../Componentes/loguin/loguin';
 import { ReactiveFormsModule } from '@angular/forms';
 import { PrimeNG } from 'primeng/config';
 import { AutoCompleteCompleteEvent, AutoCompleteModule } from 'primeng/autocomplete';

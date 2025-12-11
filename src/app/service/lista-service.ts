@@ -24,7 +24,7 @@ export class ListaService {
   }
 
   remover(id: string): Observable<void> {
-    return this.http.delete<void>('${this.apiUrl}/${id}')
+    return this.http.delete<void>(`${this.apiUrl}/${id}`)
   }
 
 }

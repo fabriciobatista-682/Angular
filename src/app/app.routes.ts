@@ -4,6 +4,7 @@ import { Loguin } from './Componentes/loguin/loguin';
 import { NotFoundError } from 'rxjs';
 import { authGuard } from './auth-guard';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
+import { Lista } from './Componentes/lista/lista';
 
 
 export const routes: Routes = [
@@ -20,6 +21,13 @@ export const routes: Routes = [
         path: 'home',
         component: Home,
         canActivate: [authGuard]
+    
+    },
+    { path: 'lista',
+        component: Lista,
+        canActivate: [authGuard]
+
+
     },
     {
         path: 'dashbord',
